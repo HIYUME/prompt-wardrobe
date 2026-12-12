@@ -1,0 +1,25 @@
+# ---- 编译产物 ----
+/dist/
+*.exe
+*.pdb
+*.obj
+*.user
+
+# ---- 本机运行数据（个人数据，不要上传）----
+/人设/
+/服装/
+/临时/
+/ico/
+/收藏.json
+/翻译设置.json
+/错误日志.txt
+/自检结果.txt
+/改名对照表.csv
+
+# ---- 系统 / 编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.swp
